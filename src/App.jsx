@@ -4,7 +4,7 @@ import WelcomeMessage from "./components/WelcomeMessage";
 
 export default function App() {
 
-  localStorage.setItem("notes", JSON.stringify([{heading: 'Welcome to Notes App', content: 'You can add Your Notes here, Thank You'}]));
+  // localStorage.setItem("notes", JSON.stringify([{heading: 'Welcome to Notes App', content: 'You can add Your Notes here, Thank You'}]));
 
   const [task, setTask] = useState(() => {
     const savedNotes = localStorage.getItem('notes');
@@ -15,8 +15,6 @@ export default function App() {
       return [];
     }
   });
-
-  console.log(task)
 
   const {
     register,
@@ -29,8 +27,6 @@ export default function App() {
 
     const copyTask = [...task];
     copyTask.push(data);
-
-    // console.log(copyTask)
 
     setTask(copyTask);
 
@@ -93,7 +89,7 @@ export default function App() {
               <div
                 key={idx}
                 id="note"
-                className="flex justify-between items-center flex-col h-60 w-80 lg:w-60 md:w-79 lg:h-65 overflow-auto bg-white rounded-2xl p-6"
+                className="flex justify-between items-center flex-col h-60 w-89 lg:w-60 md:w-79 lg:h-65 overflow-auto bg-white rounded-2xl p-6"
               >
                 <div>
                   <h1 className="leading-6 text-black font-bold text-2xl ">
