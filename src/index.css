@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+body {
+  background-color: black;
+  color: white;
+}
+
+#view-notes::-webkit-scrollbar {
+  display: none;
+}
+
+#note::-webkit-scrollbar {
+  display: none;
+}
+
+#welcome {
+  transition: 500ms ease-in-out 300ms;
+}
